@@ -143,6 +143,10 @@ GET  /api/audit-logs
 
 ## 文档
 
+- [项目恢复路线图与里程碑（当前规划入口）](docs/11-project-roadmap.md)
+- [Git 演进复盘与可复用经验](docs/12-git-evolution-lessons.md)
+- [MVP 完成情况与差距审查](docs/09-mvp-status-review.md)
+- [原里程碑与 115 项任务对照](docs/10-original-plan-comparison.md)
 - [第一阶段需求分析](docs/01-phase-1-requirements.md)
 - [总体架构设计](docs/02-architecture.md)
 - [API 草案](docs/03-api-design.md)
